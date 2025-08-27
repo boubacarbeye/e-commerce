@@ -1,0 +1,106 @@
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom:solid 1px rgb(225, 220, 220) ;
+    margin-bottom:20px ;
+}
+.sneaker{
+    display: flex;   
+    gap: 20px;
+}
+.images{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+.photo{
+    display:flex;
+    justify-content: space-between;
+}
+.photo  img{
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+}
+.photo1{
+    width: 500px;
+    height: 500px;
+    border-radius: 50px;
+    margin-bottom: 20px;
+}
+.sneak{
+    color: gray;
+    margin-bottom: 20px;
+}
+.fall{
+    font-weight: bold;
+    font-size: 50px;
+    width: 600px;
+    margin-bottom: 50px;    
+}
+.these{
+    color: gray;
+    margin-bottom: 50px;
+}
+.price{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+.price1{
+    font-size: 30px;
+}
+.percent{
+    font-size: 20px;
+    color: white;
+    padding: 5px;
+    border-radius: 10px;
+    background-color: black;
+}
+.price2{
+    color: grey;
+    margin-bottom: 20px;
+    text-decoration: line-through;
+    font-size: 20px;
+}
+.btns{
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    width: 200px;
+    background-color: rgb(190, 190, 244);
+    border-radius: 20px;
+}
+.btns button{
+    border: none;
+    background-color: transparent;
+}
+.footer{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.add-to-cart{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    width: 400px;
+    background-color:rgb(255, 166, 0);
+    border-radius: 20px;
+}
+.add-to-cart button{
+    background-color: transparent;
+    border: none;
+}
